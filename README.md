@@ -25,7 +25,7 @@ You will need [Node.js](https://nodejs.org/) and [Git](https://git-scm.com/) ins
 Open your terminal and clone the repository locally:
 
 ```bash
-git clone <YOUR-REPOSITORY-URL>
+git clone https://github.com/shraddhha/SDN_PROJECT.git
 cd sdn-visualization
 ```
 
